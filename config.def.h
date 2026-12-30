@@ -143,7 +143,7 @@ static Key keys[] = {
 	{ MODKEY, XK_e,				spawn,		SHCMD("dmbookmark") },
 	{ MODKEY, XK_d,				spawn,		SHCMD("dmdisplay") },
 	{ MODKEY, XK_s,				spawn,		SHCMD("dmbw") },
-	{ MODKEY|ShiftMask, XK_s,	spawn,	SHCMD("dmbw user") },
+	{ MODKEY|ShiftMask, XK_s,	spawn,	SHCMD("dmbw swap") },
 	{ MODKEY|ControlMask, XK_s,	spawn,	SHCMD("dmbw lock") },
 	{ MODKEY, XK_u,				spawn,		SHCMD("dmunicode") },
 	{ MODKEY, XK_BackSpace,		spawn,		SHCMD("dmsysact") },
